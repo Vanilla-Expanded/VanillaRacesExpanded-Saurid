@@ -4,8 +4,7 @@
 	<GeneDef>
 		<defName>VRESaurids_Oviparous</defName>
 		<label>oviparous</label>
-		<description>Carriers of this gene lay eggs instead of giving live birth. Eggs need time and correct conditions to hatch.
-		</description>
+		<description>Carriers of this gene lay eggs instead of giving live birth. Eggs need time and correct conditions to hatch.</description>
 		<iconPath>UI/GeneIcons/Gene_Oviparous</iconPath>
 		<displayCategory>Reproduction</displayCategory>
 		<displayOrderInCategory>100</displayOrderInCategory>
